@@ -2,6 +2,11 @@
 
 This repository contains Proxmox VE's build system for creating custom QEMU packages with Proxmox-specific patches and configurations.
 
+## Documentation
+
+- [Understanding the Codebase](doc/code.md) - Explains what this project does and how the patches work
+- [Build Instructions](doc/build.md) - Step-by-step guide for building on Debian systems
+
 ## Directory Structure
 
 ```
